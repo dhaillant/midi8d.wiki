@@ -19,3 +19,7 @@ The MIDI channel and the starting Key number can be set into code.
 <tr><td>Gate 7</td><td>F#1</td><td>#42</td></tr>
 <tr><td>Gate 8</td><td>G1</td><td>#43</td></tr>
 </table>
+
+See:
+* https://www.midi.org/specifications-old/item/gm-level-1-sound-set
+* https://musescore.org/sites/musescore.org/files/General%20MIDI%20Standard%20Percussion%20Set%20Key%20Map.pdf)
