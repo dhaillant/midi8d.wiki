@@ -5,7 +5,8 @@ It can be programmed with different Arduino skectches, and be transformed into e
 
 # midi2drum.ino
 The midi2drum.ino sketch reacts to incoming MIDI messages on channel 10 (usually dedicated to drums) and activates 8 independent drum modules.
-By default, each Gate Output is activated by NoteOn and NOteOff MIDI messages, from Key #36 (C1) up to key #43 (G1)
+By default, each Gate Output is activated by NoteOn and NOteOff MIDI messages, from Key #36 (C1) up to key #43 (G1).
+
 The MIDI channel and the starting Key number can be set into code.
 
 <table>
