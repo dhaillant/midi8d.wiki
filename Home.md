@@ -1,10 +1,10 @@
 Welcome to the midi8d wiki!
 
-midi8d is a 8 Gate outputs module, with 1 MIDI input.
+MIDI8d is a 8 Gate outputs module, with 1 MIDI input.
 It can be programmed with different Arduino skectches, and be transformed into either a 8 addressable MIDI Drum outputs, or a MIDI clock output.
 
-# midi2drum.ino
-The midi2drum.ino sketch reacts to incoming MIDI messages on channel 10 (usually dedicated to drums) and activates 8 independent drum modules.
+# midi_8_drum_gates.ino
+The midi_8_drum_gates.ino sketch reacts to incoming MIDI messages on channel 10 (usually dedicated to drums) and activates 8 independent drum modules.
 By default, each Gate Output is activated by NoteOn and NOteOff MIDI messages, from Key #36 (C1) up to key #43 (G1).
 
 The MIDI channel and the starting Key number can be set into code.
